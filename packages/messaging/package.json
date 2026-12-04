@@ -7,7 +7,7 @@
     ".": "./src/index.ts"
   },
   "dependencies": {
-    "@cfworker/json-schema": "^4.1.6",
+    "@cfworker/json-schema": "^4.1.7",
     "@vibe/contracts": "workspace:*",
     "@vibe/identity": "workspace:*",
     "@vibe/kernel": "workspace:*",
