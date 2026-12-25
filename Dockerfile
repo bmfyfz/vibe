@@ -6,7 +6,7 @@
 #
 # The first start prints the URL and the token that owns the new Vibe.
 
-FROM oven/bun:1.4 AS build
+FROM oven/bun:1.5 AS build
 WORKDIR /src
 COPY . .
 RUN bun install --frozen-lockfile
